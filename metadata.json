@@ -1,0 +1,7 @@
+{
+  "name": "ChronoSnap: Time Travel Photo Booth",
+  "description": "Transport yourself through history! Take a selfie and let our AI seamlessly insert you into various historical eras, from Ancient Egypt to Cyberpunk futures. Analyze your time-travel destinations with advanced image understanding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
